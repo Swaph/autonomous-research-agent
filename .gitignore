@@ -1,0 +1,17 @@
+# Environment / secrets
+.env
+
+# Generated reports
+report_*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
